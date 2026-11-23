@@ -168,7 +168,7 @@ window.ALUMNI = [
     "profile_url": "https://www.linkedin.com/in/-tamim-ahmed"
   },
   {
-    "name": "Tanvir Kaisar",
+    "name": "Dr. Tanvir Kaisar",
     "photo": "images/cards/tanvir-kaisar.jpg",
     "title": "Decision Scientist",
     "organization": "Delta Air Lines",

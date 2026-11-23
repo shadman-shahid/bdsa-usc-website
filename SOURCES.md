@@ -16,7 +16,7 @@ year outright, so please confirm with the person before relying on it.
 | Dr. ASM Rizvi | Ph.D., Computer Science | 2024 | Confirmed (June 2024) | [USC ISI news](https://www.isi.edu/news/972802/with-computer-science-you-can-solve-a-lot-of-problems-and-pioneer-technologies) |
 | Dr. Sushmit Hossain | Ph.D., Electrical & Computer Engineering | 2025 | Confirmed defense (Dec 2025); degree may be conferred 2025 or 2026 | [Wu group news](https://wugroup.usc.edu/news/) |
 | Dr. Tamim Ahmed | Ph.D., Biomedical Engineering | 2026 | Provided directly | |
-| Tanvir Kaisar | Ph.D., Industrial & Systems Engineering | 2026 | Likely: from a people-search site summary | [USC CREATE (PhD student in ISE)](https://create.usc.edu/five-usc-phd-students-to-study-supply-chain-sustainability/) |
+| Dr. Tanvir Kaisar | Ph.D., Industrial & Systems Engineering | 2026 | Graduation confirmed by BDSA; year from a people-search site summary | [USC CREATE (PhD student in ISE)](https://create.usc.edu/five-usc-phd-students-to-study-supply-chain-sustainability/) |
 | Farhad Kabir | MBA, Marshall School of Business | unknown | Degree likely; year unknown | [Google Scholar](https://scholar.google.com/citations?user=sT__Qr8AAAAJ) |
 | Nayeeb Rafiq | M.S., Finance (Marshall) | unknown | Degree from his own profile text; year unknown | |
 | Shafat Rahman | unknown | unknown | No public USC record found | |
