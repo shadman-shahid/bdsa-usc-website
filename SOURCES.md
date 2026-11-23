@@ -20,4 +20,14 @@ year outright, so please confirm with the person before relying on it.
 | Farhad Kabir | MBA, Marshall School of Business | unknown | Degree likely; year unknown | [Google Scholar](https://scholar.google.com/citations?user=sT__Qr8AAAAJ) |
 | Nayeeb Rafiq | M.S., Finance (Marshall) | unknown | Degree from his own profile text; year unknown | |
 | Shafat Rahman | unknown | unknown | No public USC record found | |
-| Subrata Das | none found | unknown | Current PhD student at Penn State; no USC degree found | [Penn State QC lab team](https://pqc-psu.github.io/pennstate-qc-lab/team) |
+| Subrata Das | M.S., Electrical and Computer Engineering | c. 2022 | Degree confirmed by BDSA; year inferred (USC fellowship Aug 2020, Penn State PhD from Spring 2023) | [Penn State QC lab team](https://pqc-psu.github.io/pennstate-qc-lab/team) |
+
+## Note on the ECE master's degree name
+
+Until about 2020 the department was the Ming Hsieh Department of Electrical Engineering
+and the degree was the M.S. in Electrical Engineering (MSEE), with a "VLSI Design" option
+([older catalogue](https://ee.usc.edu/info/studentresources/EE_Catalogue.html),
+[2016 department article](https://minghsiehece.usc.edu/2016/10/10-years-as-the-ming-hsieh-department-of-electrical-engineering/)).
+By spring 2021 USC forms already used the M.S. in Electrical and Computer Engineering (MSECE)
+([USC progressive degree form](https://academicprograms.usc.edu/wp-content/uploads/2025/07/VITERBI-Electrical-and-Computer-Engineering-7.25.pdf)),
+which is the current name ([program page](https://viterbigradadmission.usc.edu/programs/masters/msprograms/electrical-engineering/ms-electrical-and-computer-engineering/)).

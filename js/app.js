@@ -7,6 +7,19 @@
 
   var state = { sector: "All", query: "" };
 
+  // Ph.D. graduates first, then master's; anyone whose USC degree isn't known yet goes last.
+  var LEVELS = [
+    { key: "phd", label: "Ph.D. Graduates" },
+    { key: "masters", label: "Master’s Graduates" },
+    { key: "other", label: "USC Degree to Be Confirmed" }
+  ];
+  function level(p) {
+    var d = (p.degree || "").replace(/\./g, "").toLowerCase();
+    if (d === "phd") return "phd";
+    if (/^(ms|ma|mba|meng|mph|mpp|mfa|mcs)\b/.test(d)) return "masters";
+    return "other";
+  }
+
   // Site text
   document.querySelectorAll("[data-site]").forEach(function (el) {
     var v = SITE[el.getAttribute("data-site")];
@@ -105,19 +118,29 @@
       return;
     }
 
-    var groups = [];
-    list.forEach(function (p) {
-      var label = p.year ? "Class of " + p.year : "Graduation year to be confirmed";
-      var g = groups[groups.length - 1];
-      if (!g || g.label !== label) { g = { label: label, people: [] }; groups.push(g); }
-      g.people.push(p);
-    });
+    LEVELS.forEach(function (lvl) {
+      var people = list.filter(function (p) { return level(p) === lvl.key; });
+      if (!people.length) return;
 
-    groups.forEach(function (g) {
-      root.appendChild(el("section", { class: "year-group" }, [
-        el("h2", { class: "year-heading", text: g.label }),
-        el("div", { class: "cards" }, g.people.map(card))
-      ]));
+      var groups = [];
+      people.forEach(function (p) {
+        var label = p.year ? "Class of " + p.year : "Graduation year to be confirmed";
+        var g = groups[groups.length - 1];
+        if (!g || g.label !== label) { g = { label: label, people: [] }; groups.push(g); }
+        g.people.push(p);
+      });
+
+      root.appendChild(el("section", { class: "level-section", id: lvl.key }, [
+        el("h2", { class: "level-heading" }, [
+          document.createTextNode(lvl.label),
+          el("span", { class: "level-count", text: people.length + (people.length === 1 ? " alumnus" : " alumni") })
+        ])
+      ].concat(groups.map(function (g) {
+        return el("div", { class: "year-group" }, [
+          el("h3", { class: "year-heading", text: g.label }),
+          el("div", { class: "cards" }, g.people.map(card))
+        ]);
+      }))));
     });
   }
 

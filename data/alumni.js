@@ -112,11 +112,12 @@ window.ALUMNI = [
     "title": "PhD Candidate",
     "organization": "Penn State",
     "location": "",
-    "degree": "",
-    "field": "",
-    "year": null,
+    "degree": "M.S.",
+    "field": "Electrical and Computer Engineering",
+    "year": 2022,
     "sector": "Academia",
-    "profile_url": "https://www.linkedin.com/in/subrata-das-psu/"
+    "profile_url": "https://www.linkedin.com/in/subrata-das-psu/",
+    "year_approx": true
   },
   {
     "name": "Nayeeb Rafiq",
