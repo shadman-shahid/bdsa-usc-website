@@ -49,7 +49,7 @@
   function shortYear(y) { return "’" + String(y).slice(-2); }
 
   function card(p) {
-    var nameText = p.name + (p.year ? " " + shortYear(p.year) : "");
+    var nameText = p.name + (p.year && !p.year_approx ? " " + shortYear(p.year) : "");
     var nameNode = p.profile_url
       ? el("a", { href: p.profile_url, target: "_blank", rel: "noopener" }, [document.createTextNode(nameText), extIcon()])
       : el("span", { class: "no-link", text: nameText });
@@ -57,7 +57,7 @@
     var degreeBits = [p.degree, p.field].filter(Boolean).join(", ");
     var degree = degreeBits
       ? [el("p", { class: "card-degree-label", text: "USC Degree" }),
-         el("ul", { class: "card-degree" }, [el("li", { text: degreeBits + (p.year ? " (" + p.year + ")" : "") })])]
+         el("ul", { class: "card-degree" }, [el("li", { text: degreeBits + (p.year ? " (" + (p.year_approx ? "c. " : "") + p.year + ")" : "") })])]
       : [];
 
     return el("article", { class: "card" }, [

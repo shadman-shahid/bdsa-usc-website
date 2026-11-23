@@ -17,3 +17,7 @@ No build step: open `index.html` in a browser, or host the folder on GitHub Page
   `tools/make_thumbs.py`, then run `python3 tools/make_thumbs.py` (needs Pillow)
   to produce the 360x450 card photo in `images/cards/`.
 - **Colors and fonts:** CSS variables at the top of `css/style.css`.
+
+## Graduation years
+
+See `SOURCES.md` for where each year came from and how confident it is.

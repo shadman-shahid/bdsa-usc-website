@@ -11,13 +11,14 @@
 //   field        Degree field, e.g. "Electrical Engineering"
 //   year         USC graduation year (number). Used to order by seniority.
 //                Leave null if unknown; those people are listed last.
+//   year_approx  Optional. true if the year is an estimate; shown as "c. 2007".
 //   sector       "Industry", "Academia" or "Government & Research Labs"
 //   profile_url  LinkedIn or other profile link ("" for none)
 
 window.SITE = {
-  name: "Alumni Network",
+  name: "Bangladeshi Students Association (BDSA) - USC",
   heading: "Meet Our Alumni",
-  intro: "Our alumni have gone on to lead companies, run research labs and teach at universities around the country. Browse the directory below to see where they are now, and click a name to visit their profile.",
+  intro: "BDSA - USC alumni have gone on to lead companies, run research labs and teach at universities around the country. Browse the directory below to see where they are now, and click a name to visit their profile.",
 };
 
 window.ALUMNI = [
@@ -27,9 +28,9 @@ window.ALUMNI = [
     "title": "Co-Founder & CEO",
     "organization": "GrayMatter Robotics",
     "location": "",
-    "degree": "",
-    "field": "",
-    "year": null,
+    "degree": "Ph.D.",
+    "field": "Mechanical Engineering",
+    "year": 2019,
     "sector": "Industry",
     "profile_url": "https://www.linkedin.com/in/ariyankabir/"
   },
@@ -39,9 +40,9 @@ window.ALUMNI = [
     "title": "Robotics and Artificial Intelligence Researcher",
     "organization": "U.S. Army DEVCOM Army Research Laboratory",
     "location": "",
-    "degree": "",
-    "field": "",
-    "year": null,
+    "degree": "Ph.D.",
+    "field": "Computer Science",
+    "year": 2022,
     "sector": "Government & Research Labs",
     "profile_url": "https://www.linkedin.com/in/sarah-alhussaini"
   },
@@ -63,9 +64,9 @@ window.ALUMNI = [
     "title": "Software Research Engineer/Scientist",
     "organization": "Intel Corporation",
     "location": "Santa Clara, California",
-    "degree": "",
-    "field": "",
-    "year": null,
+    "degree": "Ph.D.",
+    "field": "Electrical Engineering",
+    "year": 2023,
     "sector": "Industry",
     "profile_url": "https://www.linkedin.com/in/ragib-ahsan-6ababb125"
   },
@@ -75,9 +76,9 @@ window.ALUMNI = [
     "title": "Staff Engineer",
     "organization": "Marvell Technology",
     "location": "Irvine, California",
-    "degree": "",
-    "field": "",
-    "year": null,
+    "degree": "Ph.D.",
+    "field": "Electrical Engineering",
+    "year": 2024,
     "sector": "Industry",
     "profile_url": "https://www.linkedin.com/in/rezwan-a-rasul"
   },
@@ -99,8 +100,8 @@ window.ALUMNI = [
     "title": "Program Manager",
     "organization": "Logging-In.com Inc",
     "location": "",
-    "degree": "",
-    "field": "",
+    "degree": "MBA",
+    "field": "Marshall School of Business",
     "year": null,
     "sector": "Industry",
     "profile_url": "https://www.linkedin.com/in/farhadkabir/"
@@ -123,8 +124,8 @@ window.ALUMNI = [
     "title": "Associate",
     "organization": "Goldman Sachs",
     "location": "Salt Lake City, Utah",
-    "degree": "",
-    "field": "",
+    "degree": "M.S.",
+    "field": "Finance (Marshall School of Business)",
     "year": null,
     "sector": "Industry",
     "profile_url": "https://www.linkedin.com/in/nayeebrafiq/"
@@ -147,9 +148,9 @@ window.ALUMNI = [
     "title": "HW Engineer",
     "organization": "Apple Inc.",
     "location": "",
-    "degree": "",
-    "field": "",
-    "year": null,
+    "degree": "Ph.D.",
+    "field": "Electrical & Computer Engineering",
+    "year": 2025,
     "sector": "Industry",
     "profile_url": "https://www.linkedin.com/in/sushmit-hossain-4a2a3a179/"
   },
@@ -171,23 +172,24 @@ window.ALUMNI = [
     "title": "Decision Scientist",
     "organization": "Delta Air Lines",
     "location": "Los Angeles Metropolitan Area",
-    "degree": "",
-    "field": "",
-    "year": null,
+    "degree": "Ph.D.",
+    "field": "Industrial & Systems Engineering",
+    "year": 2026,
     "sector": "Industry",
     "profile_url": "https://www.linkedin.com/in/tanvir-kaisar-50389abb/"
   },
   {
     "name": "Roksana Karim, MD, PhD",
     "photo": "images/cards/roksana-karim.jpg",
-    "title": "",
+    "title": "Professor of Clinical Population and Public Health Sciences",
     "organization": "Keck School of Medicine of USC",
     "location": "",
-    "degree": "",
-    "field": "",
-    "year": null,
+    "degree": "Ph.D.",
+    "field": "Epidemiology",
+    "year": 2007,
     "sector": "Academia",
-    "profile_url": "https://keck.usc.edu/faculty-search/roksana-karim/"
+    "profile_url": "https://keck.usc.edu/faculty-search/roksana-karim/",
+    "year_approx": true
   },
   {
     "name": "Dr. Jasim Uddin",
@@ -195,9 +197,9 @@ window.ALUMNI = [
     "title": "Senior Director of Research & Development",
     "organization": "LiNova Energy",
     "location": "California",
-    "degree": "",
-    "field": "",
-    "year": null,
+    "degree": "Ph.D.",
+    "field": "Organic Chemistry",
+    "year": 2007,
     "sector": "Industry",
     "profile_url": "https://www.linkedin.com/in/jasim-uddin-phd-08b936106"
   }
