@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alumni Directory</title>
+  <meta name="description" content="Directory of alumni, their photos and where they work now.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-site="name">Alumni Network</span>
+          <span class="brand-sub">Alumni Directory</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#directory">Directory</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <h1 data-site="heading">Meet Our Alumni</h1>
+      <p data-site="intro"></p>
+    </section>
+
+    <section class="browse" id="directory" aria-label="Browse alumni">
+      <h2>Find an Alumnus</h2>
+      <p class="hint">Browse by sector or search by name, employer or field. Alumni are listed by seniority, earliest USC graduates first.</p>
+      <hr class="short-rule">
+      <ul class="sectors" id="sectors"></ul>
+      <div class="search-row">
+        <label class="visually-hidden" for="search">Search alumni</label>
+        <input id="search" type="search" placeholder="Search" autocomplete="off">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      </div>
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+    </section>
+
+    <section id="alumni" class="alumni" aria-label="Alumni list"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> <span data-site="name">Alumni Network</span>. Photos and details shared with permission.</p>
+    </div>
+  </footer>
+
+  <script src="data/alumni.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
