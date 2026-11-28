@@ -31,6 +31,7 @@ FOCUS = {
     "zuhayer-mahtab": (0.47, 0.37, 1.0),
     "baishakhi-rani-biswas": (0.60, 0.45, 0.45),
     "mashnoon-alam-sakib": (0.47, 0.36, 1.0),
+    "onyx-s-ahmad": (0.70, 0.55, 0.45),
 }
 OUT_W, OUT_H = 360, 450
 

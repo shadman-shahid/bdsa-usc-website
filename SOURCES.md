@@ -28,6 +28,7 @@ year outright, so please confirm with the person before relying on it.
 | Faiz Ali Zaman | LL.M., Media and Entertainment Law | 2026 | From his LinkedIn, shared by BDSA | [LinkedIn](https://www.linkedin.com/in/faizzaman/) |
 | Priyanka Rani | M.S., Computer Science | 2026 | From her LinkedIn, shared by BDSA | [LinkedIn](https://www.linkedin.com/in/priyanka-rani/) |
 | Mashnoon Alam Sakib | M.S., Electrical Engineering | 2021 | From his LinkedIn, shared by BDSA | [LinkedIn](https://www.linkedin.com/in/mashnoon-alam-sakib-431507169/) |
+| Onyx S. Ahmad | MBA, Marshall; M.S., Industrial & Systems Engineering | 2025 | From his LinkedIn, shared by BDSA | [LinkedIn](https://www.linkedin.com/in/onyx-s-ahmad7/) |
 
 ## Note on the ECE master's degree name
 

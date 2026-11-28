@@ -300,5 +300,20 @@ window.ALUMNI = [
     "year": 2021,
     "sector": "Government & Research Labs",
     "profile_url": "https://www.linkedin.com/in/mashnoon-alam-sakib-431507169/"
+  },
+  {
+    "name": "Onyx S. Ahmad",
+    "photo": "images/cards/onyx-s-ahmad.jpg",
+    "title": "Vice President of Business Development",
+    "organization": "International Filter Products",
+    "location": "Alhambra, California",
+    "degree": "MBA",
+    "field": "Marshall School of Business",
+    "year": 2025,
+    "extra_degrees": [
+      "M.S., Industrial & Systems Engineering (2025)"
+    ],
+    "sector": "Industry",
+    "profile_url": "https://www.linkedin.com/in/onyx-s-ahmad7/"
   }
 ];
