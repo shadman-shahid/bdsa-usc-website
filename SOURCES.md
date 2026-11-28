@@ -18,6 +18,7 @@ year outright, so please confirm with the person before relying on it.
 | Dr. Tamim Ahmed | Ph.D., Biomedical Engineering | 2026 | Confirmed by BDSA | |
 | Dr. Tanvir Kaisar | Ph.D., Industrial & Systems Engineering | 2026 | Graduation confirmed by BDSA; year from a people-search site summary | [USC CREATE (PhD student in ISE)](https://create.usc.edu/five-usc-phd-students-to-study-supply-chain-sustainability/) |
 | Dr. Zuhayer Mahtab | Ph.D., Industrial & Systems Engineering; M.S., Operations Research | 2025 (M.S. 2024) | From his LinkedIn, shared by BDSA | [LinkedIn](https://www.linkedin.com/in/zuhayermahtab/) |
+| Dr. Baishakhi Rani Biswas | Ph.D., Electrical Engineering; M.S., Computer Engineering | 2025 (M.S. 2024) | From her LinkedIn, shared by BDSA | [LinkedIn](https://www.linkedin.com/in/baishakhi-rani-biswas-530a06143/) |
 | Farhad Kabir | MBA, Marshall School of Business | 2023 | Year confirmed by BDSA | [Google Scholar](https://scholar.google.com/citations?user=sT__Qr8AAAAJ) |
 | Nayeeb Rafiq | M.S., Finance (Marshall) | unknown | Degree from his own profile text; year unknown | |
 | Shafat Rahman | unknown | 2024 | USC dates 2023 to 2024 per BDSA; degree type not yet confirmed | [LinkedIn](https://www.linkedin.com/in/shafatrahman/) |
@@ -26,6 +27,7 @@ year outright, so please confirm with the person before relying on it.
 | Sarah Uddin, EIT | M.S., Aerospace Engineering; M.S., Engineering Management | 2024 | From her LinkedIn, shared by BDSA (field names mapped from LinkedIn's generic categories) | [LinkedIn](https://www.linkedin.com/in/sarah-uddin-eit-14932b176/) |
 | Faiz Ali Zaman | LL.M., Media and Entertainment Law | 2026 | From his LinkedIn, shared by BDSA | [LinkedIn](https://www.linkedin.com/in/faizzaman/) |
 | Priyanka Rani | M.S., Computer Science | 2026 | From her LinkedIn, shared by BDSA | [LinkedIn](https://www.linkedin.com/in/priyanka-rani/) |
+| Mashnoon Alam Sakib | M.S., Electrical Engineering | 2021 | From his LinkedIn, shared by BDSA | [LinkedIn](https://www.linkedin.com/in/mashnoon-alam-sakib-431507169/) |
 
 ## Note on the ECE master's degree name
 

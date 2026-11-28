@@ -29,6 +29,8 @@ FOCUS = {
     "samiha-tasnim": (0.48, 0.52, 0.42),
     "sarah-uddin": (0.50, 0.42, 1.0),
     "zuhayer-mahtab": (0.47, 0.37, 1.0),
+    "baishakhi-rani-biswas": (0.60, 0.45, 0.45),
+    "mashnoon-alam-sakib": (0.47, 0.36, 1.0),
 }
 OUT_W, OUT_H = 360, 450
 

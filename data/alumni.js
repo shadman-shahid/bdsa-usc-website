@@ -273,5 +273,32 @@ window.ALUMNI = [
     ],
     "sector": "Industry",
     "profile_url": "https://www.linkedin.com/in/zuhayermahtab/"
+  },
+  {
+    "name": "Dr. Baishakhi Rani Biswas",
+    "photo": "images/cards/baishakhi-rani-biswas.jpg",
+    "title": "Senior Memory Circuit Design Engineer",
+    "organization": "Broadcom",
+    "location": "Minneapolis, Minnesota",
+    "degree": "Ph.D.",
+    "field": "Electrical Engineering",
+    "year": 2025,
+    "extra_degrees": [
+      "M.S., Computer Engineering (2024)"
+    ],
+    "sector": "Industry",
+    "profile_url": "https://www.linkedin.com/in/baishakhi-rani-biswas-530a06143/"
+  },
+  {
+    "name": "Mashnoon Alam Sakib",
+    "photo": "images/cards/mashnoon-alam-sakib.jpg",
+    "title": "DOE Research Fellow",
+    "organization": "Lawrence Berkeley National Laboratory / University of California, Irvine",
+    "location": "Irvine, California",
+    "degree": "M.S.",
+    "field": "Electrical Engineering",
+    "year": 2021,
+    "sector": "Government & Research Labs",
+    "profile_url": "https://www.linkedin.com/in/mashnoon-alam-sakib-431507169/"
   }
 ];
