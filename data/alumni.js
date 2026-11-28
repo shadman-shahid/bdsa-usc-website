@@ -11,7 +11,9 @@
 //   field        Degree field, e.g. "Electrical Engineering"
 //   year         USC graduation year (number). Used to order by seniority.
 //                Leave null if unknown; those people are listed last.
-//   year_approx  Optional. true if the year is an estimate; shown as "c. 2007".
+//   year_approx  Optional. true if the year is only an estimate: it is used for
+//                ordering but not shown on the page.
+//   level        Optional. "phd" or "masters" when degree is blank.
 //   sector       "Industry", "Academia" or "Government & Research Labs"
 //   profile_url  LinkedIn or other profile link ("" for none)
 
@@ -141,7 +143,8 @@ window.ALUMNI = [
     "field": "",
     "year": 2024,
     "sector": "Industry",
-    "profile_url": "https://www.linkedin.com/in/shafatrahman/"
+    "profile_url": "https://www.linkedin.com/in/shafatrahman/",
+    "level": "masters"
   },
   {
     "name": "Dr. Sushmit Hossain",
