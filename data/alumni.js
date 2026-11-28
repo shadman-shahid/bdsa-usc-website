@@ -56,7 +56,7 @@ window.ALUMNI = [
     "field": "Economics",
     "year": 2023,
     "sector": "Academia",
-    "profile_url": "https://economics.yale.edu/people/islamul-haque"
+    "profile_url": "https://islamulhaque.com/"
   },
   {
     "name": "Dr. Ragib Ahsan",
@@ -102,7 +102,7 @@ window.ALUMNI = [
     "location": "",
     "degree": "MBA",
     "field": "Marshall School of Business",
-    "year": null,
+    "year": 2023,
     "sector": "Industry",
     "profile_url": "https://www.linkedin.com/in/farhadkabir/"
   },
@@ -139,9 +139,9 @@ window.ALUMNI = [
     "location": "New York",
     "degree": "",
     "field": "",
-    "year": null,
+    "year": 2024,
     "sector": "Industry",
-    "profile_url": ""
+    "profile_url": "https://www.linkedin.com/in/shafatrahman/"
   },
   {
     "name": "Dr. Sushmit Hossain",
