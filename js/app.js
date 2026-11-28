@@ -17,7 +17,7 @@
     if (p.level) return p.level;
     var d = (p.degree || "").replace(/\./g, "").toLowerCase();
     if (d === "phd") return "phd";
-    if (/^(ms|ma|mba|meng|mph|mpp|mfa|mcs)\b/.test(d)) return "masters";
+    if (/^(ms|ma|mba|meng|mph|mpp|mfa|mcs|llm)\b/.test(d)) return "masters";
     return "other";
   }
 
@@ -60,6 +60,11 @@
     return svg;
   }
 
+  function initials(name) {
+    return name.replace(/^Dr\.?\s+/i, "").replace(/,.*$/, "").split(/\s+/)
+      .filter(Boolean).map(function (w) { return w[0]; }).join("").slice(0, 2).toUpperCase();
+  }
+
   function shortYear(y) { return "’" + String(y).slice(-2); }
 
   function card(p) {
@@ -70,13 +75,16 @@
 
     var degreeBits = [p.degree, p.field].filter(Boolean).join(", ");
     var degree = degreeBits
-      ? [el("p", { class: "card-degree-label", text: "USC Degree" }),
-         el("ul", { class: "card-degree" }, [el("li", { text: degreeBits + (p.year && !p.year_approx ? " (" + p.year + ")" : "") })])]
+      ? [el("p", { class: "card-degree-label", text: (p.extra_degrees && p.extra_degrees.length) ? "USC Degrees" : "USC Degree" }),
+         el("ul", { class: "card-degree" }, [el("li", { text: degreeBits + (p.year && !p.year_approx ? " (" + p.year + ")" : "") })]
+           .concat((p.extra_degrees || []).map(function (t) { return el("li", { text: t }); })))]
       : [];
 
     return el("article", { class: "card" }, [
       el("div", { class: "card-photo" }, [
-        el("img", { src: p.photo, alt: "Photo of " + p.name, loading: "lazy", width: "360", height: "450" })
+        p.photo
+          ? el("img", { src: p.photo, alt: "Photo of " + p.name, loading: "lazy", width: "360", height: "450" })
+          : el("div", { class: "photo-initials", "aria-hidden": "true", text: initials(p.name) })
       ]),
       el("div", { class: "card-body" }, [
         el("h3", { class: "card-name" }, [nameNode]),

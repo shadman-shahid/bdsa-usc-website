@@ -24,6 +24,11 @@ FOCUS = {
     "tanvir-kaisar": (0.67, 0.50, 0.60),
     "roksana-karim": (0.50, 0.40, 1.0),
     "jasim-uddin": (0.48, 0.35, 1.0),
+    "faiz-ali-zaman": (0.47, 0.28, 1.0),
+    "priyanka-rani": (0.48, 0.38, 1.0),
+    "samiha-tasnim": (0.48, 0.52, 0.42),
+    "sarah-uddin": (0.50, 0.42, 1.0),
+    "zuhayer-mahtab": (0.47, 0.37, 1.0),
 }
 OUT_W, OUT_H = 360, 450
 

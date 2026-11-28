@@ -14,6 +14,7 @@
 //   year_approx  Optional. true if the year is only an estimate: it is used for
 //                ordering but not shown on the page.
 //   level        Optional. "phd" or "masters" when degree is blank.
+//   extra_degrees Optional. More USC degrees, e.g. ["M.S., Engineering Management (2024)"].
 //   sector       "Industry", "Academia" or "Government & Research Labs"
 //   profile_url  LinkedIn or other profile link ("" for none)
 
@@ -206,5 +207,71 @@ window.ALUMNI = [
     "year": 2007,
     "sector": "Industry",
     "profile_url": "https://www.linkedin.com/in/jasim-uddin-phd-08b936106"
+  },
+  {
+    "name": "Faiz Ali Zaman",
+    "photo": "images/cards/faiz-ali-zaman.jpg",
+    "title": "Barrister-at-Law; Media, IP & Corporate Lawyer",
+    "organization": "",
+    "location": "Los Angeles, California",
+    "degree": "LL.M.",
+    "field": "Media and Entertainment Law (Gould School of Law)",
+    "year": 2026,
+    "sector": "Industry",
+    "profile_url": "https://www.linkedin.com/in/faizzaman/"
+  },
+  {
+    "name": "Priyanka Rani",
+    "photo": "images/cards/priyanka-rani.jpg",
+    "title": "Software Engineer",
+    "organization": "Tata Consultancy Services",
+    "location": "Irving, Texas",
+    "degree": "M.S.",
+    "field": "Computer Science",
+    "year": 2026,
+    "sector": "Industry",
+    "profile_url": "https://www.linkedin.com/in/priyanka-rani/"
+  },
+  {
+    "name": "Samiha Tasnim",
+    "photo": "images/cards/samiha-tasnim.jpg",
+    "title": "Product Quality Analyst",
+    "organization": "Abbott",
+    "location": "Los Angeles, California",
+    "degree": "M.S.",
+    "field": "Biomedical Engineering",
+    "year": 2024,
+    "sector": "Industry",
+    "profile_url": "https://www.linkedin.com/in/samiha-tasnim-8aa27020b/"
+  },
+  {
+    "name": "Sarah Uddin, EIT",
+    "photo": "images/cards/sarah-uddin.jpg",
+    "title": "Aerospace Engineer",
+    "organization": "Federal Aviation Administration",
+    "location": "Washington DC-Baltimore Area",
+    "degree": "M.S.",
+    "field": "Aerospace Engineering",
+    "year": 2024,
+    "extra_degrees": [
+      "M.S., Engineering Management (2024)"
+    ],
+    "sector": "Government & Research Labs",
+    "profile_url": "https://www.linkedin.com/in/sarah-uddin-eit-14932b176/"
+  },
+  {
+    "name": "Dr. Zuhayer Mahtab",
+    "photo": "images/cards/zuhayer-mahtab.jpg",
+    "title": "Senior Operations Research Analyst",
+    "organization": "XPO",
+    "location": "Waltham, Massachusetts",
+    "degree": "Ph.D.",
+    "field": "Industrial & Systems Engineering",
+    "year": 2025,
+    "extra_degrees": [
+      "M.S., Operations Research (2024)"
+    ],
+    "sector": "Industry",
+    "profile_url": "https://www.linkedin.com/in/zuhayermahtab/"
   }
 ];

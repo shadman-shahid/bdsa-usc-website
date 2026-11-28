@@ -152,6 +152,11 @@ a { color: var(--accent); }
   box-shadow: 0 0 0 3px #eef0f3;
 }
 .card-photo img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; background: #e9ecef; }
+.photo-initials {
+  aspect-ratio: 4 / 5; display: flex; align-items: center; justify-content: center;
+  background: #efe4e6; color: var(--accent);
+  font-size: 32px; font-weight: 700; letter-spacing: .04em;
+}
 .card-body { min-width: 0; padding-top: 4px; }
 .card-body::before {
   content: ""; display: block; width: 100px;
