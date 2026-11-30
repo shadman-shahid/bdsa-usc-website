@@ -22,5 +22,4 @@ def make(url, name):
         a = cv2.cvtColor(np.array(img.convert("RGB").resize((size, size))), cv2.COLOR_RGB2BGR)
         data, _, _ = cv2.QRCodeDetector().detectAndDecode(a)
         print(name, size, "decodes to:", repr(data), "OK" if data == url else "FAIL")
-make("https://bdsa-usc.github.io/", "bdsa-usc-alumni-qr")
-make("https://shadman-shahid.github.io/bdsa-usc-website/", "bdsa-usc-alumni-qr-current-address")
+make("https://shadman-shahid.github.io/bdsa-usc-website/", "bdsa-usc-alumni-qr")
